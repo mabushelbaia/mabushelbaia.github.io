@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="0x">
-  <rect width="64" height="64" fill="#0c0c0e"/>
-  <g fill="none" stroke="#ff8200" stroke-width="6" stroke-linecap="round">
-    <rect x="9" y="16" width="20" height="32" rx="10"/>
-    <path d="M38 27l16 21M54 27L38 48"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Terminal prompt">
+  <rect width="64" height="64" rx="14" fill="#ff8200"/>
+  <g fill="none" stroke="#0c0c0e" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <polyline points="15,20 30,32 15,44"/>
+    <path d="M35 44h14"/>
   </g>
 </svg>
